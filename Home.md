@@ -362,6 +362,7 @@ arithmetics whenever possible.
 `ShiftOut()`  
 WMath: `map()`  
 HardwareSerial  
+`serialEvent()`
 Print  
 `pulseInLong()`  
 [SPI](docs/SPI.md):
